@@ -14,7 +14,7 @@ Libraries do this very well today, and most people use them directly without tou
 
 ## 2. Data
 
-The data is a publicly available house price dataset ([dataset name](dataset-link)). It has 545 rows and 13 columns: the target `price` and 12 features:
+The data is a publicly available house price dataset ([House Price](https://www.kaggle.com/datasets/yasserh/housing-prices-dataset)). It has 545 rows and 13 columns: the target `price` and 12 features:
 
 `area`, `bedrooms`, `bathrooms`, `stories`, `mainroad`, `guestroom`, `basement`, `hotwaterheating`, `airconditioning`, `parking`, `prefarea`, `furnishingstatus`
 
